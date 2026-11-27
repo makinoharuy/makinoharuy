@@ -19,9 +19,9 @@ Mahasiswa Teknik Geodesi Universitas Diponegoro | GIS • Remote Sensing • Web
 
 ## 💼 Work Experience
 
-### GIS Analyst — AlphaCode
+### POI Verificator - MAPID
 
-**October 2026**
+**November 2026**
 
 ### GIS Analyst — MAPID
 
